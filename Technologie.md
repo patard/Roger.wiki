@@ -9,6 +9,8 @@ quelques liens collectés
 * http://razzpisampler.oreilly.com/
 * https://www.youtube.com/watch?v=JJXzlCK4vnY
 * https://learn.adafruit.com/adafruit-motor-selection-guide
+* http://eskimon.fr/287-arduino-602-un-moteur-qui-de-la-tete-le-servo-moteur (tres bonne explication servo-moteur)
+* http://eskimon.fr/68-arduino-6-le-mouvement-grace-aux-moteurs (moteur en général: un must pour les newbies)
 
 ## Alimentation 
 Il faut probablement 2 alimentations
