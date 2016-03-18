@@ -8,6 +8,8 @@ ROGER (RObot GEneRique) est un projet dont l'objectif premier est la découverte
 ## Spécifications
 Roger est un robot qui doit se déplacer de façon autonome ou piloté à distance par opérateur.
 
+[link2specif](https://github.com/patard/Roger/wiki/Sp%C3%A9cifications)
+
 ## Technologies
 La base sera constituée d'une carte Raspberry (https://www.raspberrypi.org/products/raspberry-pi-2-model-b/).
 
