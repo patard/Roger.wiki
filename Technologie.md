@@ -34,6 +34,7 @@ TO confirm si c'est utile: créer un/des scripts de configuration pour le projet
 * C/C++ pour les modules
 * VHDL si on utilise des FPGA
 * Python pour les modélisations rapides et les scripts
+
 ## DBUS
 http://www.yoannsculo.fr/introduction-au-systeme-de-communication-inter-processus-d-bus/
 
