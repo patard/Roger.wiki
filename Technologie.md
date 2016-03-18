@@ -31,9 +31,9 @@ Liste non exhaustives:
 TO confirm si c'est utile: créer un/des scripts de configuration pour le projet (positionne les variables d'environnement nécessaire, autres à définir)
 
 # Langages de programmation
-C/C++ pour les modules
-VHDL si on utilise des FPGA
-Python pour les modélisations rapides et les scripts
+* C/C++ pour les modules
+* VHDL si on utilise des FPGA
+* Python pour les modélisations rapides et les scripts
 ## DBUS
 http://www.yoannsculo.fr/introduction-au-systeme-de-communication-inter-processus-d-bus/
 
@@ -41,5 +41,5 @@ http://www.yoannsculo.fr/introduction-au-systeme-de-communication-inter-processu
 Git (latest version)
 
 # Outils
-IDE : eclipse CDT + PyDev + (plug in mylyn pour liaison avec gitHub)
-Hébergement: gitHub
+* IDE : eclipse CDT + PyDev + (plug in mylyn pour liaison avec gitHub)
+* Hébergement: gitHub
