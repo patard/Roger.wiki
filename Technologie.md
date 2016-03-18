@@ -3,6 +3,11 @@
 Raspberry pi 2
 
 Moteur : ADU
+quelques liens collectés
+http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
+http://razzpisampler.oreilly.com/
+https://www.youtube.com/watch?v=JJXzlCK4vnY
+https://learn.adafruit.com/adafruit-motor-selection-guide
 
 Alimentation 
 Il faut probablement 2 alimentations
