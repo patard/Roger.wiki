@@ -5,10 +5,10 @@
 ## Moteur : ADU
 quelques liens collectés
 
-http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
-http://razzpisampler.oreilly.com/
-https://www.youtube.com/watch?v=JJXzlCK4vnY
-https://learn.adafruit.com/adafruit-motor-selection-guide
+* http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
+* http://razzpisampler.oreilly.com/
+* https://www.youtube.com/watch?v=JJXzlCK4vnY
+* https://learn.adafruit.com/adafruit-motor-selection-guide
 
 ## Alimentation 
 Il faut probablement 2 alimentations
@@ -18,7 +18,7 @@ Il faut probablement 2 alimentations
 
 # OS de développement
 Windows (lol)
-TBD
+
 Le projet sera fait en cross-compilation: le développement sera fait sur une machine différente de la cible.
 Une idée serait de définir une VM (ubuntu ou autres) embarquant déjà tout ou du moins beaucoup des outils nécessaires au projet. Pour ce faire chacun pourra installer Oracle VM VirtualBox (https://www.virtualbox.org/)
 Liste non exhaustives:
