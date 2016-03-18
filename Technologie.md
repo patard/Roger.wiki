@@ -1,0 +1,37 @@
+# Matériel
+
+Raspberry pi 2
+
+Moteur : ADU
+
+Alimentation 
+Il faut probablement 2 alimentations
+* pour la raspberry
+* pour le moteur
+
+
+# OS de développement
+Windows (lol)
+TBD
+Le projet sera fait en cross-compilation: le développement sera fait sur une machine différente de la cible.
+Une idée serait de définir une VM (ubuntu ou autres) embarquant déjà tout ou du moins beaucoup des outils nécessaires au projet. Pour ce faire chacun pourra installer Oracle VM VirtualBox (https://www.virtualbox.org/)
+Liste non exhaustives:
+* OS : Ubuntu ?
+* Git (version) + gitk 
+* SDK (à compléter - version etc)
+* python (version ?)
+* eclipse base CDT Mars + plugin pydev + Git + mylyn github (pyunit etc ...)
+
+TO confirm si c'est utile: créer un/des scripts de configuration pour le projet (positionne les variables d'environnement nécessaire, autres à définir)
+
+# Langages de programmation
+C/C++ pour les modules
+VHDL si on utilise des FPGA
+Python pour les modélisations rapides et les scripts
+
+#Gconf
+Git (latest version)
+
+# Outils
+IDE : eclipse CDT + PyDev + (plug in mylyn pour liaison avec gitHub)
+Hébergement: gitHub
