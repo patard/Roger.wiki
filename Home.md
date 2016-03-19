@@ -11,7 +11,7 @@ Roger est un robot qui doit se déplacer de façon autonome ou piloté à distan
 [link2specif](https://github.com/patard/Roger/wiki/Sp%C3%A9cifications)
 
 ## Technologies
-La base sera constituée d'une carte Raspberry (https://www.raspberrypi.org/products/raspberry-pi-2-model-b/).
+La base sera constituée d'une carte Raspberry .
 
 [link2techno](https://github.com/patard/Roger/wiki/Technologie)
 
