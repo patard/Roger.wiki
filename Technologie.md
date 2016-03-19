@@ -19,6 +19,9 @@ Il faut probablement 2 alimentations
 * pour le moteur
 
 
+## outils design hard
+* http://fritzing.org/home/
+
 # OS de développement
 Windows (lol)
 
