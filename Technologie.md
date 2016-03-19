@@ -3,15 +3,33 @@
 ## Raspberry pi 2
 * (https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 
-## Moteur : ADU
+## Moteur(s)
 quelques liens collectés
 
 * http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
 * http://razzpisampler.oreilly.com/
 * https://www.youtube.com/watch?v=JJXzlCK4vnY
 * https://learn.adafruit.com/adafruit-motor-selection-guide
-* http://eskimon.fr/287-arduino-602-un-moteur-qui-de-la-tete-le-servo-moteur (tres bonne explication servo-moteur)
 * http://eskimon.fr/68-arduino-6-le-mouvement-grace-aux-moteurs (moteur en général: un must pour les newbies)
+
+Il y a 3 types de moteurs:
+* les moteurs à courant continu (avec ou sans charbon - brush en anglish). 
+* les servo-moteurs: permettent un contrôle de la direction. A noter qu'il existe un asservissement de la direction.
+* les moteurs pas-à-pas : permettent un contrôle précis de la vitesse/position mais peu efficaces.
+
+L'usage standard sur une voiture télécommandée ou un robot est d'avoir 1 ou 2 moteur(s) courant continu pour assurer la mobilité des roues arrières. Un servo-moteur sur le train avant pour contrôler la direction. Il faudra peut-être faire des essais avec une configuration de ce genre pour voir si la précision de déplacement est suffisante.
+
+Une alternative (à documenter) est de prévoir un moteur par roue motrice (donc 2). Ce moteur serait équipé d'un compteur en quadrature (à documenter) afin de renseigner très précisément le déplacement effectué par chacune des roues. On parle alors d'odométrie. Un inconvénient est que prix des moteurs augmente. 
+Exemple de prix:
+* http://www.lextronic.fr/P5448-moteur-reducteur-avec-encodeur.html
+* http://www.generationrobots.com/fr/400947-moteur-cc-pololu-25d-52l-avec-reducteur-34-1-et-encodeur-pololu.html
+
+Théorie:
+* http://www.generationrobots.com/blog/en/2014/01/encodeurs-robotique-mobile/
+* http://poivron-robotique.fr/Premier-pas-avec-des-moteurs-et.html
+ 
+
+
 
 ## Alimentation 
 Il faut probablement 2 alimentations
