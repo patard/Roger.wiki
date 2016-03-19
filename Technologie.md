@@ -1,6 +1,7 @@
 # Matériel
 
 ## Raspberry pi 2
+* (https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 
 ## Moteur : ADU
 quelques liens collectés
