@@ -46,7 +46,7 @@ Il faut probablement 2 alimentations
 Windows (lol)
 
 Le projet sera fait en cross-compilation: le développement sera fait sur une machine différente de la cible.
-Une idée serait de définir une VM (ubuntu ou autres) embarquant déjà tout ou du moins beaucoup des outils nécessaires au projet. Pour ce faire chacun pourra installer Oracle VM VirtualBox (https://www.virtualbox.org/)
+Une idée serait de définir une VM (ubuntu ou autres) embarquant déjà tout ou du moins beaucoup des outils nécessaires au projet. De cette façon tout contributeur potentiel pourra bénéficier presque immédiatement d'un environnement opérationnel . La seule installation serait Oracle VM VirtualBox (https://www.virtualbox.org/)
 Liste non exhaustives:
 * OS : Ubuntu ?
 * Git (version) + gitk 
