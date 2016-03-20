@@ -38,16 +38,16 @@ Avec moteur 500RPM. on a 500*0.314=157 metres parcourus par minutes (soit 9.420 
 
 exemple de specif d'un moteur:
 
-Gear ratio:	19:1
-Free-run speed @ 6V:	256 rpm
-Free-run current @ 6V:	250 mA
-Stall current @ 6V:	2500 mA
-Stall torque @ 6V:	42 oz·in
-Free-run speed @ 12V:	500 rpm
-Free-run current @ 12V:	300 mA
-Stall current @ 12V:	5000 mA
-Stall torque @ 12V:	84 oz·in
-Lead length:	11 in
+* Gear ratio:	19:1
+* Free-run speed @ 6V:	256 rpm
+* Free-run current @ 6V:	250 mA
+* Stall current @ 6V:	2500 mA
+* Stall torque @ 6V:	42 oz·in
+* Free-run speed @ 12V:	500 rpm
+* Free-run current @ 12V:	300 mA
+* Stall current @ 12V:	5000 mA
+* Stall torque @ 12V:	84 oz·in
+* Lead length:	11 in
 
 
-on voit que vitesse à 6v = vitesse à 12V/2. Ce n'est pas le cas pour le courant.
+on voit que vitesse à 6v = vitesse à 12V/2. 
