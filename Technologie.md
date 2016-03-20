@@ -24,10 +24,13 @@ Note: spécifier la précision voulue.
 Une alternative est de prévoir un moteur par roue motrice (donc 2). Ce moteur serait équipé d'un compteur en quadrature  afin de renseigner très précisément le déplacement effectué par chacune des roues. On parle alors d'odométrie. Un inconvénient est que prix des moteurs augmente. 
 Exemple de prix:
 * http://www.lextronic.fr/P5448-moteur-reducteur-avec-encodeur.html
+* https://www.pololu.com/product/2823
 * http://www.generationrobots.com/fr/400947-moteur-cc-pololu-25d-52l-avec-reducteur-34-1-et-encodeur-pololu.html
 
 Théorie:
 * http://blog.3sigma.fr/arduino/tutoriel-arduino-asservissement-en-vitesse-dun-moteur-a-courant-continu/
+* http://www.pobot.org/Asservissement-d-un-moteur-a.html
+*http://www.ferdinandpiette.com/blog/2012/04/asservissement-en-vitesse-dun-moteur-avec-arduino/
 * http://www.generationrobots.com/blog/en/2014/01/encodeurs-robotique-mobile/
 * http://poivron-robotique.fr/Premier-pas-avec-des-moteurs-et.html
  
