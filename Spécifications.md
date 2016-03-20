@@ -13,15 +13,15 @@ La photo suivante présente le premier draft de découpe fonctionnelle imaginée
 # Spécifications moteur
 
 Hypothèses de travail:
-* roue 5cm de rayon: r
+* roue 5cm de rayon: r (un tour de roue = 0.314 metres parcourus)
 * vitesse max voulue 5km/h
 * précision : 1cm
 
 Données moteur : 
 * RPM : V
 * couple : C (traduction de la puissance)
-* Tension
-* consommation en Ampères
+* Tension: la tension à ses bornes et la vitesse de sortie sont liées. Plus la tension sera élevée et plus la vitesse sera grande.  Le moteur n’arrivera pas à tourner pour une tension trop basse. C’est un peu comme si vous aviez une tension de seuil de démarrage. En dessous de cette tension, le moteur est à l’arrêt, et au dessus il tourne correctement avec une relation de type « 100 trs/min/volts » (autrement dit, le moteur tournera à 100 tours par minutes pour 1 volt, puis 200 tours par minutes pour 2 volts et etc etc… bien entendu le 100 est pris comme un exemple purement arbitraire, chaque moteur a sa caractéristique propre)
+* consommation en Ampères: pour avoir plus de couple le moteur consomme plus de courant. Autrement dit, plus le moteur doit entrainer qqch de lourd plus il consomme et donc plus la batterie se décharge vite.
 * facteur de réduction : Fr
 * résolution du compteur : res
 
@@ -29,5 +29,11 @@ Ce qui donne :
 * compte par révolution : res * Fr. Et comme une révolution vaut 360 degrés, on a : précision du codeur en degre = 360/ (res*Fr). En cm cela donne : 2pi*r/(res*Fr).
 
 
+
+
 https://www.pololu.com/product/2822 
-Application numérique pour roue de 5cm et moteur Fr = 19, res=64. Précison de 0.026 cm (A vérifier si me suis pas trompé dans les calculs)
+Application numérique pour roue de 5cm et moteur Fr = 19, res=64. Précison de 0.026 cm (A vérifier si me suis pas trompé dans les calculs).
+
+Avec moteur 500RPM. on a 500*0.314=157 metres parcourus par minutes (soit 9.420 km/h). Rappel: en diminuant la tension on peut diminuer la vitesse.
+
+exemple de specif:
