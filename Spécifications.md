@@ -13,9 +13,9 @@ La photo suivante présente le premier draft de découpe fonctionnelle imaginée
 # Spécifications moteur
 
 Hypothèses de travail:
-* roue 5cm de rayon: r (un tour de roue = 0.314 metres parcourus)
-* vitesse max voulue 5km/h
-* précision : 1cm
+* roue 5cm de rayon: r (un tour de roue = 2PI*0.05=0.314 mètres parcourus)
+* vitesse max voulue 5km/h ?
+* précision : 1cm ?
 
 Données moteur : 
 * RPM : V
@@ -26,7 +26,9 @@ Données moteur :
 * résolution du compteur : res
 
 Ce qui donne : 
-* compte par révolution : res * Fr. Et comme une révolution vaut 360 degrés, on a : précision du codeur en degre = 360/ (res*Fr). En cm cela donne : 2pi*r/(res*Fr).
+* compte par révolution : res * Fr. Et comme une révolution vaut 360 degrés, on a : précision du codeur en degre = 360/ (res*Fr). 
+
+En cm cela donne : 2PI*r/(res*Fr).
 
 
 
