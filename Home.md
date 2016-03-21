@@ -2,6 +2,8 @@
 
 Ce wiki a pour but de collecter les idées et réflexions autour du projet.
 
+http://patard.github.io/Roger
+
 # Description du projet
 ROGER (RObot GEneRique) est un projet dont l'objectif premier est la découverte et/ou l'apprentissage de technologies et outils tournant autour de la robotique.
 
