@@ -34,7 +34,7 @@ Ce qui donne :
 
 
 
-Application numérique pour roue de 5cm et moteur https://www.pololu.com/product/2822 
+Application numérique pour **roue de 5cm** et moteur https://www.pololu.com/product/2822 
 
 exemple de specif d'un moteur:
 
