@@ -30,7 +30,7 @@ Exemple de prix:
 Théorie:
 * http://blog.3sigma.fr/arduino/tutoriel-arduino-asservissement-en-vitesse-dun-moteur-a-courant-continu/
 * http://www.pobot.org/Asservissement-d-un-moteur-a.html
-*http://www.ferdinandpiette.com/blog/2012/04/asservissement-en-vitesse-dun-moteur-avec-arduino/
+* http://www.ferdinandpiette.com/blog/2012/04/asservissement-en-vitesse-dun-moteur-avec-arduino/
 * http://www.generationrobots.com/blog/en/2014/01/encodeurs-robotique-mobile/
 * http://poivron-robotique.fr/Premier-pas-avec-des-moteurs-et.html
  
