@@ -4,13 +4,8 @@
 * (https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 
 ## Moteur(s)
-quelques liens collectés
 
-* http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
-* http://razzpisampler.oreilly.com/
-* https://www.youtube.com/watch?v=JJXzlCK4vnY
-* https://learn.adafruit.com/adafruit-motor-selection-guide
-* http://eskimon.fr/68-arduino-6-le-mouvement-grace-aux-moteurs (moteur en général: un must pour les newbies)
+### Théorie
 
 Il y a 3 types de moteurs:
 * les moteurs à courant continu (avec ou sans charbon - brush en anglish). 
@@ -23,14 +18,22 @@ Note: spécifier la précision voulue.
 
 Une alternative est de prévoir un moteur par roue motrice (donc 2). Ce moteur serait équipé d'un compteur en quadrature  afin de renseigner très précisément le déplacement effectué par chacune des roues. On parle alors d'odométrie. Un inconvénient est que prix des moteurs augmente. 
 
+Ci dessous des liens pointant vers des explications d'asservissement de moteurs
 
-Théorie:
 * http://blog.3sigma.fr/arduino/tutoriel-arduino-asservissement-en-vitesse-dun-moteur-a-courant-continu/
 * http://www.pobot.org/Asservissement-d-un-moteur-a.html
 * http://www.ferdinandpiette.com/blog/2012/04/asservissement-en-vitesse-dun-moteur-avec-arduino/
 * http://www.generationrobots.com/blog/en/2014/01/encodeurs-robotique-mobile/
 * http://poivron-robotique.fr/Premier-pas-avec-des-moteurs-et.html
- 
+
+
+### Des exemples de réalisation
+
+* http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
+* http://razzpisampler.oreilly.com/
+* https://www.youtube.com/watch?v=JJXzlCK4vnY
+* https://learn.adafruit.com/adafruit-motor-selection-guide
+* http://eskimon.fr/68-arduino-6-le-mouvement-grace-aux-moteurs (moteur en général: un must pour les newbies) 
 
 
 
