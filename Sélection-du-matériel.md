@@ -24,6 +24,9 @@
 
 A voir, ce genre de moteur low-cost qui pourrait permettre d'avancer vite et pas cher sur le fonctionnel et l'asservissement : 
 * http://www.dfrobot.com/index.php?route=product/product&product_id=827
+* http://www.amazon.fr/TBS2651-Chassis-voiture-intelligent-encodeur/dp/B018FYECCE/ref=sr_1_3?ie=UTF8&qid=1458675684&sr=8-3&keywords=moteur+encodeur#productDetails
+
+ATTENTION, je ne pense pas que ce soient des encodeurs en quadrature
 
 # Matériel sélectionné
 
