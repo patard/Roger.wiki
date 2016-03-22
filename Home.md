@@ -1,6 +1,6 @@
 # Welcome to the Roger wiki!
 
-Ce wiki a pour but de collecter les idées et réflexions autour du projet.
+Ce wiki a pour but de collecter les idées et réflexions autour du projet. N'hésitez pas à l'enrichir et le réorganiser.
 
 http://patard.github.io/Roger
 
