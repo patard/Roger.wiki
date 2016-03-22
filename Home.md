@@ -9,13 +9,14 @@ ROGER (RObot GEneRique) est un projet dont l'objectif premier est la découverte
 
 ## Spécifications
 Roger est un robot qui doit se déplacer de façon autonome ou piloté à distance par opérateur.
+Cependant, la première grande étape de construction serait de parvenir à le faire avancer avancer en ligne droite.
 
 Il serait composé de (première idée à paufiner):
 * 2 roues motrices 
 * 1 à 2 roues folles pour la stabilité
 * 2 moteurs chargés de mouvoir les roues motrices
 * une raspberry Pi 2
-* un arduino (à envisager pour contrôler les moteurs si RPI pas assez réactif)
+* un arduino ou pas ? (à envisager pour contrôler les moteurs si RPI pas assez réactif)
 * une à 2 batteries
 
 [link2specif](https://github.com/patard/Roger/wiki/Sp%C3%A9cifications)
