@@ -14,7 +14,7 @@ Cependant, la première grande étape de construction serait de parvenir à le f
 Il serait composé de (première idée à paufiner):
 * 2 roues motrices 
 * 1 à 2 roues folles pour la stabilité
-* 2 moteurs chargés de mouvoir les roues motrices
+* 2 moteurs chargés d'entrainer les roues motrices
 * une raspberry Pi 2
 * un arduino ou pas ? (à envisager pour contrôler les moteurs si RPI pas assez réactif)
 * une à 2 batteries
