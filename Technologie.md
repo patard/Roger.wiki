@@ -22,13 +22,6 @@ L'usage standard sur une voiture télécommandée ou un robot est d'avoir 1 ou 2
 Note: spécifier la précision voulue.
 
 Une alternative est de prévoir un moteur par roue motrice (donc 2). Ce moteur serait équipé d'un compteur en quadrature  afin de renseigner très précisément le déplacement effectué par chacune des roues. On parle alors d'odométrie. Un inconvénient est que prix des moteurs augmente. 
-Exemple de prix:
-* http://www.lextronic.fr/P5448-moteur-reducteur-avec-encodeur.html
-* https://www.pololu.com/product/2823
-* http://www.generationrobots.com/fr/400947-moteur-cc-pololu-25d-52l-avec-reducteur-34-1-et-encodeur-pololu.html
-
-A voir, ce genre de moteur low-cost qui pourrait permettre d'avancer vite et pas cher sur le fonctionnel et l'asservissement : 
-* http://www.dfrobot.com/index.php?route=product/product&product_id=827
 
 
 Théorie:
