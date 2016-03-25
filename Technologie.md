@@ -5,12 +5,6 @@
 
 ## Moteur(s)
 
-### Théorie
-
- Il faudra peut-être faire des essais avec une configuration de ce genre pour voir si la précision de déplacement est suffisante.
-
-Note: spécifier la précision voulue.
-
 
 
 Ci dessous des liens pointant vers des explications d'asservissement de moteurs
@@ -20,14 +14,6 @@ Ci dessous des liens pointant vers des explications d'asservissement de moteurs
 * http://www.ferdinandpiette.com/blog/2012/04/asservissement-en-vitesse-dun-moteur-avec-arduino/
 
 * http://poivron-robotique.fr/Premier-pas-avec-des-moteurs-et.html
-
-
-### Des exemples de réalisation
-
-* http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
-* http://razzpisampler.oreilly.com/
-* https://www.youtube.com/watch?v=JJXzlCK4vnY
-
 
 
 
