@@ -20,44 +20,9 @@ La photo suivante présente le premier draft de découpe fonctionnelle imaginée
 ![Draft1DecoupeFontionnelle](https://github.com/patard/Roger/blob/master/RogerFoncDraft.png)
 
 
-# Spécifications moteur
-
-Hypothèses de travail:
-* roue 5cm de rayon: r (un tour de roue = 2*PI*r = 2PI*0.05  =0.314 mètres parcourus)
-* vitesse max voulue : 5km/h (A définir) ?
-* précision : 1cm (A définir) ?
-
-
-Ce qui donne : 
-* compte par révolution : res * Fr.
- Et comme une révolution vaut 360 degrés, on obtient : précision du codeur en degré = 360/ (res*Fr). 
-
-Ce qui donne : 
-* précision en cm = 2PI*r/(res*Fr).
 
 
 
-Application numérique pour **roue de 5cm** et moteur https://www.pololu.com/product/2822 
 
-exemple de specif d'un moteur:
-
-* Gear ratio:	19:1
-* Free-run speed @ 6V:	256 rpm
-* Free-run current @ 6V:	250 mA
-* Stall current @ 6V:	2500 mA
-* Stall torque @ 6V:	42 oz·in
-* Free-run speed @ 12V:	500 rpm
-* Free-run current @ 12V:	300 mA
-* Stall current @ 12V:	5000 mA
-* Stall torque @ 12V:	84 oz·in
-* Lead length:	11 in
-
-on voit que vitesse à 6v = vitesse à 12V/2.
-
-Pour Fr = 19 et res=64 on trouve une précison de 0.026 cm (A vérifier si me suis pas trompé dans les calculs).
-
-Avec moteur 500RPM (à 12 volts), on a 500*0.314=157 metres parcourus par minutes (soit 9.420 km/h).
-
-Rappel: en diminuant la tension on peut diminuer la vitesse.
 
  
