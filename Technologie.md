@@ -1,29 +1,3 @@
-# Matériel
-
-## Raspberry pi 2
-* (https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
-
-## Moteur(s)
-
-
-
-Ci dessous des liens pointant vers des explications d'asservissement de moteurs
-
-* http://blog.3sigma.fr/arduino/tutoriel-arduino-asservissement-en-vitesse-dun-moteur-a-courant-continu/
-* http://www.pobot.org/Asservissement-d-un-moteur-a.html
-* http://www.ferdinandpiette.com/blog/2012/04/asservissement-en-vitesse-dun-moteur-avec-arduino/
-
-* http://poivron-robotique.fr/Premier-pas-avec-des-moteurs-et.html
-
-
-
-
-## Alimentation 
-Il faut probablement 2 alimentations
-* pour la raspberry
-* pour le moteur
-
-
 ## outils design hard
 * http://fritzing.org/home/
 
