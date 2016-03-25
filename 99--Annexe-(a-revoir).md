@@ -14,7 +14,7 @@
 
 ## Logiciels
 
-* http://fritzing.org/home/ logiciel permettant dessiner des circuit électrique.
+* http://fritzing.org/home/ logiciel permettant dessiner des circuits électriques.
 
 
 ### OS de développement
