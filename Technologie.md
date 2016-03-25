@@ -27,8 +27,8 @@ Ci dessous des liens pointant vers des explications d'asservissement de moteurs
 * http://computers.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051
 * http://razzpisampler.oreilly.com/
 * https://www.youtube.com/watch?v=JJXzlCK4vnY
-* https://learn.adafruit.com/adafruit-motor-selection-guide
-* http://eskimon.fr/68-arduino-6-le-mouvement-grace-aux-moteurs (moteur en général: un must pour les newbies) 
+
+
 
 
 
