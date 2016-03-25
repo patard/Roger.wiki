@@ -1,6 +1,3 @@
-## outils design hard
-* http://fritzing.org/home/
-
 # OS de développement
 Windows (lol)
 
