@@ -7,16 +7,11 @@
 
 ### Théorie
 
-Il y a 3 types de moteurs:
-* les moteurs à courant continu (avec ou sans charbon - brush en anglish). 
-* les servo-moteurs: permettent un contrôle de la direction. A noter qu'il existe un asservissement de la direction.
-* les moteurs pas-à-pas : permettent un contrôle précis de la vitesse/position.
-
-L'usage standard sur une voiture télécommandée ou un robot est d'avoir 1 ou 2 moteur(s) courant continu pour assurer la mobilité des roues arrières. Un servo-moteur sur le train avant pour contrôler la direction. Il faudra peut-être faire des essais avec une configuration de ce genre pour voir si la précision de déplacement est suffisante.
+ Il faudra peut-être faire des essais avec une configuration de ce genre pour voir si la précision de déplacement est suffisante.
 
 Note: spécifier la précision voulue.
 
-Une alternative est de prévoir un moteur par roue motrice (donc 2). Ce moteur serait équipé d'un compteur en quadrature  afin de renseigner très précisément le déplacement effectué par chacune des roues. On parle alors d'odométrie. Un inconvénient est que prix des moteurs augmente. 
+
 
 Ci dessous des liens pointant vers des explications d'asservissement de moteurs
 
