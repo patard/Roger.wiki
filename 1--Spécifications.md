@@ -27,13 +27,6 @@ Hypothèses de travail:
 * vitesse max voulue : 5km/h (A définir) ?
 * précision : 1cm (A définir) ?
 
-Données moteur : 
-* RPM : Vrad
-* couple : C (traduction de la puissance)
-* Tension: la tension à ses bornes et la vitesse de sortie sont liées. Plus la tension sera élevée et plus la vitesse sera grande.  Le moteur n’arrivera pas à tourner pour une tension trop basse. C’est un peu comme si vous aviez une tension de seuil de démarrage. En dessous de cette tension, le moteur est à l’arrêt, et au dessus il tourne correctement avec une relation de type « 100 trs/min/volts » (autrement dit, le moteur tournera à 100 tours par minutes pour 1 volt, puis 200 tours par minutes pour 2 volts et etc etc… bien entendu le 100 est pris comme un exemple purement arbitraire, chaque moteur a sa caractéristique propre)
-* consommation en Ampères: pour avoir plus de couple le moteur consomme plus de courant. Autrement dit, plus le moteur doit entrainer qqch de lourd plus il consomme et donc plus la batterie se décharge vite.
-* facteur de réduction : Fr
-* résolution du compteur : res
 
 Ce qui donne : 
 * compte par révolution : res * Fr.
