@@ -1,10 +1,10 @@
 # Mission de Roger
 
 Roger est un robot qui doit se déplacer de façon autonome ou piloté à distance par opérateur.
-Cependant, la première grande étape de construction serait de parvenir à le faire avancer en ligne droite.
+La première grande étape de construction serait de parvenir à le faire avancer en ligne droite.
 
-Roger doit se déplacer de façon autonome afin de couvrir entièrement une surface donnée.
-Un opérateur doit aussi pouvoir prendre la main à distance afin de le diriger.
+A terme, afin de se comporter comme un robot aspirateur, Roger devra se déplacer de façon autonome pour couvrir entièrement une surface donnée.
+Un opérateur doit aussi pouvoir prendre la main à distance afin de le diriger (ça c'est pour le fun !).
 
 # Découpe fonctionnelle
 
