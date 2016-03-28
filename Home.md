@@ -13,7 +13,7 @@ L'idée de départ était d'aboutir à la construction d'un robot aspirateur.
 Une des contrainte fixée est l'utilisation du Rapsberry PI2.
 
 # Equipe
-L'idée principale du projet, plus que le résultat, est la découverte en équipe.
+L'idée principale du projet est la découverte et l'apprentissage en équipe.
 
 Les contributeurs ont un profil plus informaticien qu'électronicien. 
 C'est pourquoi certains liens pourront pointer vers des rappels des notions élémentaires de l'électronique qui constituent une (re)découverte. 
