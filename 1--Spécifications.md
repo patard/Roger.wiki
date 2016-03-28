@@ -1,6 +1,6 @@
 # Mission de Roger
 
-Roger est un robot qui doit se déplacer de façon autonome ou piloté à distance par opérateur.
+Roger est un robot qui doit se déplacer de façon autonome ou être piloté à distance par un opérateur.
 La première grande étape de construction serait de parvenir à le faire avancer en ligne droite.
 
 A terme, afin de se comporter comme un robot aspirateur, Roger devra se déplacer de façon autonome pour couvrir entièrement une surface donnée.
