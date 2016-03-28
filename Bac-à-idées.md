@@ -13,6 +13,13 @@ On pourrait y trouver odometrie, pont en H, syntaxe python, divers rappel de cod
 
 ***
 
+- Utiliser une page pour les messages, les concertations inter-equipe
+
+
+***
+
+* Ajouter une page news 
+
 
 
 
