@@ -25,6 +25,8 @@ Parametres possibles :
 taille des roues, 
 espacement des roues, 
 poids?, 
+puissance moteur, 
+accélération maximale souhaitée, 
 tension moyenne max cible pour une instruction max commandée
 
 fichier xml, parsing ?
