@@ -27,7 +27,8 @@ espacement des roues,
 poids?, 
 puissance moteur, 
 accélération maximale souhaitée, 
-tension moyenne max cible pour une instruction max commandée
+tension moyenne max cible pour une instruction max commandée, 
+tension alimentation moteur, 
 
 fichier xml, parsing ?
 
