@@ -1,5 +1,9 @@
 Il pourra être question d'introduire un FPGA.
 
+Le lien suivant explique comment controler des moteurs avec un FPGA Altera:
+
+* https://www.youtube.com/watch?v=A0tbCGsvZo0
+
 **TODO: à documenter**
 
 Quelques références pour commencer …
