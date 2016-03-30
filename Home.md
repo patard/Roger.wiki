@@ -6,11 +6,11 @@ http://patard.github.io/Roger
 
 
 # Description du projet
-ROGER (RObot GEneRique) est un projet dont l'objectif premier est la découverte et/ou l'apprentissage de technologies et outils tournant autour de la robotique.
+ROGER (RObot GEneRique) est un projet dont l'objectif premier est la découverte et l'apprentissage de technologies et outils tournant autour de la robotique.
 
 L'idée de départ était d'aboutir à la construction d'un robot aspirateur. 
 
-Une des contraintes fixée est l'utilisation du Rapsberry PI2.
+Une des contraintes fixée est l'utilisation du Rapsberry PI.
 
 # Equipe
 L'idée directrice du projet est la découverte et l'apprentissage en équipe.
