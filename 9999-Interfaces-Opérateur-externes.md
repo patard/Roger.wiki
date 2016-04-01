@@ -2,6 +2,7 @@
    * interface sonore (bipper, HP, ...)
    * Module LCD [Exemple parmis tant d'autres](https://learn.adafruit.com/drive-a-16x2-lcd-directly-with-a-raspberry-pi/overview)
    * LED
+   * Indicateur de charge batterie
    * ???
 
 * Interfaces Opérateur->ROGER
