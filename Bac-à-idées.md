@@ -15,10 +15,14 @@ On pourrait y trouver odometrie, pont en H, syntaxe python, divers rappel de cod
 
 - Utiliser une page pour les messages, les concertations inter-equipe
 
+***
+
+- ajouter un indicateur de charge batterie
+
 
 ***
 
-* Ajouter une page news 
+* Ajouter une page news ("Last update")
 
 
 
