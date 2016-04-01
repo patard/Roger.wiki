@@ -22,7 +22,7 @@ On pourrait y trouver odometrie, pont en H, syntaxe python, divers rappel de cod
 
 ***
 
-* Ajouter une page news ("Last update")
+* Ajouter une page news ("Last update, release notes ???")
 
 
 
