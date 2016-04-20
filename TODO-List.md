@@ -32,11 +32,8 @@ tension alimentation moteur,
 
 fichier xml, parsing ?
 
+***
 - DBUS
 
+cf http://yoannsculo.developpez.com/tutoriels/linux/introduction-dbus/
 
-
-
-***
-
-- Voir comment organiser et afficher les pages (sommaire latéral)
