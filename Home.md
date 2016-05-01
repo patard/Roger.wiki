@@ -2,6 +2,8 @@
 
 Ce wiki a pour but de collecter les idées et réflexions autour du projet. N'hésitez pas à l'enrichir et le réorganiser.
 
+Le lien suivant a été généré automatiquement. A terme, il pourra servir de devanture pour vanter les "prouesses" du robot.
+
 http://patard.github.io/Roger
 
 
