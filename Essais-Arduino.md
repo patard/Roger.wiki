@@ -1,6 +1,6 @@
 # Code Arduino
 
-## Rotation du moteur dans les deux sens
+## Rotation du moteur dans les deux sens (code à revoir)
 
 `const byte encoder0pinA = 2;//A pin -> the interrupt pin 0`
 
@@ -25,16 +25,22 @@
 `double _PI_ = 3.14159265359;`
  
 `void setup()`
+
 `{  `
+
   `Serial.begin(57600);//Initialize the serial port`
+
   `EncoderInit();//Initialize the module`
+
   `Serial.println(PI);`
 `}`
  
 `void loop()`
 `{`
   `digitalWrite(I1, 1);`
+
   `digitalWrite(I2, 0);`
+
   `for(int i = 0 ; i < 256 ; i++)`
   `{`
     `analogWrite(enA, i);`
@@ -42,10 +48,13 @@
   `}`
   
   `digitalWrite(I1, 0);`
+
   `digitalWrite(I2, 1);`
+
   `for(int i = 255 ; i >=0 ; i--)`
   `{`
     `analogWrite(enA, i);`
+
     `delay(10);`
   `}`
   `delay(100);`
