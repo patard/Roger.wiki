@@ -12,7 +12,6 @@ ROGER (RObot GEneRique) est un projet dont l'objectif premier est la découverte
 
 L'idée de départ était d'aboutir à la construction d'un robot aspirateur. 
 
-Une des contraintes fixée est l'utilisation du Rapsberry PI.
 
 # Equipe
 L'idée directrice du projet est la découverte et l'apprentissage en équipe.
