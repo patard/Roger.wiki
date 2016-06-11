@@ -3,6 +3,8 @@ http://letsmakerobots.com/node/6734
 
 http://www.rugcommunity.org/page/dfrobot-hcrmobile-robot
 
+https://www.youtube.com/watch?v=LyBPsznn0Fc
+
 
 
 * chassis + moteurs + encodeurs :  
