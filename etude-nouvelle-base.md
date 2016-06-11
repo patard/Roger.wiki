@@ -1,6 +1,8 @@
 
 http://letsmakerobots.com/node/6734
 
+http://www.rugcommunity.org/page/dfrobot-hcrmobile-robot
+
 
 
 * chassis + moteurs + encodeurs :  
