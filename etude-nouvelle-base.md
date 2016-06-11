@@ -51,6 +51,9 @@ Avantages:
 Inconvénients :  
 * lenteur de chargement (problématique pour le modélisme mais pas pour nous).    
 
+http://www.conrad.fr/ce/fr/product/250202/Batterie-Plomb-AGM-sans-entretien-12-V-7-Ah-Conrad-energy?ref=list
+
+
 TODO : connectique batterie
 
 
