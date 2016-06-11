@@ -13,6 +13,8 @@ http://www.robotshop.com/eu/fr/controleur-double-moteur-14a-pololu.html : 64 eur
 
 # batterie puissance  
 
+http://www.ensta-bretagne.fr/lebars/robots_batteries.pdf
+
 ## estimer la consommation
 
 Le lien suivant explique comment estimer l'autonomie d'une batterie:  
