@@ -1,4 +1,8 @@
 
+http://letsmakerobots.com/node/6734
+
+
+
 * chassis + moteurs + encodeurs :  
 http://www.robotshop.com/eu/fr/base-mobile-hcr-dfrobot.html : 510 euros  
 
