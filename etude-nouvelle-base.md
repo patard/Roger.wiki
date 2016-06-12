@@ -61,6 +61,8 @@ TODO : connectique batterie
 
 * chargeur batterie
 
+http://chargeur-batteries-plomb-12v-24v.over-blog.com/
+
 http://www.conrad.fr/ce/fr/product/250338/Chargeur-automatique-daccus-au-plomb-H-Tronic-AL-300-Pro?ref=list
 
 * circuit surveillance batterie (évite la totale décharge)
