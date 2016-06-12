@@ -61,14 +61,43 @@ TODO : connectique batterie
 
 * chargeur batterie
 
+http://www.conrad.fr/ce/fr/product/250338/Chargeur-automatique-daccus-au-plomb-H-Tronic-AL-300-Pro?ref=list
+
 * circuit surveillance batterie (évite la totale décharge)
+
+https://skyduino.wordpress.com/2012/08/09/arduino-mesurer-la-tension-dun-batterie/  
+https://openclassrooms.com/forum/sujet/arduino-mesurer-la-charge-d-une-batterie
+
+Comme je te l'ai dis, avec uniquement la tension, tu ne pourras pas avoir quelque chose de précis.
+
+En effet, voici la courbe de décharge d'une batterie plomb de 1 éléments (pour une batterie 12V, il faut multiplier par 6) :
+
+
+
+Lorsque tu mesures 2.3*6 = 13.8V, la batterie est chargée à 100%, il lui reste donc 100% de sa capacité soit 6Ah
+
+Lorsque tu mesures 2.1*6 = 12.6V, la batterie est chargée à 80%, il lui reste donc 6Ah*80% = 4.8Ah
+
+Lorsque tu mesures 2.0*6 = 12.0V, la batterie est chargée à 20%, il lui reste donc 6Ah*20% = 1.2Ah
+
+Bref, une chute d'à peine 0.6V correspond à 60% de l'autonomie de la batterie donc c'est impossible d'avoir quelque chose de précis et fiable.
+
+De plus, la tension dépend aussi de la température et de la consommation donc ça rend la chose encore plus dure.
+
+Pour être précis, il faut impérativement mesurer et intégrer le courant que la batterie débite.
 
 # Autre matos
 
 * batterie RPi + arduino
-TODO
+http://www.magdiblog.fr/divers/comment-alimenter-votre-raspberry-pi-avec-une-batterie/  
+https://openclassrooms.com/forum/sujet/alimentation-raspberry-1 ou l'on apprend qu'alimenter RPi avec broche GPIO n'est pas si malin que ca. Mais aussi qu'il nous vous un regulateur de tension à découpage pour Arduino et RPi.
+
+
+Le Nano peut être alimenté par le PC via le connecteur USB mini-B, de 7 à 12V via la pin 30 (Vin) ou via une alimentation 5V régulée sur la pin 27 (5v). Le Nano sélectionne automatiquement son alimentation sur la source au voltage le plus élevé.
+
 
 * regulateur de tension pour alimenter RPI
+http://www.robotshop.com/en/125v-35v-3a-adjustable-step-down-voltage-regulator.html
 
 * Arduino mega
 * Arduino UNO ou nano (Q 5)
