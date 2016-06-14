@@ -95,7 +95,7 @@ http://www.robotshop.com/eu/fr/controleur-deux-moteurs-dc-10a-5-30v.html : 15 eu
 
 
 * capteurs
-  1. SR 04 (* 5) : http://www.robotshop.com/en/hc-sr04-ultrasonic-range-finder.html  3.1 euros chacun
+  1. SR 04 (* 5) : http://www.robotshop.com/en/hc-sr04-ultra01-ultrasonic-range-finder.html  3.5 dollars chacun
   1. imu  : http://www.robotshop.com/en/9dof-motiontracking-mems-imu.html 30euros
 
 * fils électriques (gros moteurs/batteries, fin circuit commande, fin avec embout)
