@@ -1,5 +1,5 @@
 
-http://letsmakerobots.com/node/6734
+http://letsmakerobots.com/node/6734 : exemple de réalisation avec le chassis
 
 http://www.rugcommunity.org/page/dfrobot-hcrmobile-robot
 
