@@ -1,5 +1,7 @@
 # Base HCR de chez DFROBOTS
 
+Cette base est constituée d'un chassis, de 2 moteurs avec leurs encodeurs.
+
 lien commercial vers chassis + moteurs + encodeurs (510 euros) : http://www.robotshop.com/eu/fr/base-mobile-hcr-dfrobot.html 
 
 http://letsmakerobots.com/node/6734 : exemple de réalisation avec le chassis
@@ -77,20 +79,23 @@ Le Nano peut être alimenté par le PC via le connecteur USB mini-B, de 7 à 12V
 
 * base + moteurs + encodeurs : http://www.robotshop.com/eu/fr/base-mobile-hcr-dfrobot.html : 510 euros
 
+* batterie + chargeur + fils : 20 + 15 + 10 soit environ 50 euros
+
 * controleur moteur (pont en H) :  
 http://www.robotshop.com/eu/fr/controleur-double-moteur-14a-pololu.html : 64 euros ('tain se font plez les gars ! )
 http://www.robotshop.com/eu/fr/controleur-deux-moteurs-dc-10a-5-30v.html : 15 euros
 
 * regulateur de tension pour alimenter RPI : http://www.robotshop.com/en/125v-35v-3a-adjustable-step-down-voltage-regulator.html : 10 euros
 
-* Arduino mega : http://www.robotshop.com/en/arduino-mega-2560-microcontroller-rev3.html
+* Arduino mega : http://www.robotshop.com/en/arduino-mega-2560-microcontroller-rev3.html : 36 euros
+
 * Arduino UNO ou nano (Q 5)
 * RPi3 : environ 50 euros
 * boitier Rpi3 : 5 euros
 
 
 * capteurs
-  1. SR 04 (* 5) : http://www.robotshop.com/en/hc-sr04-ultrasonic-range-finder.html  3euros chacun
+  1. SR 04 (* 5) : http://www.robotshop.com/en/hc-sr04-ultrasonic-range-finder.html  3.1 euros chacun
   1. imu  : http://www.robotshop.com/en/9dof-motiontracking-mems-imu.html 30euros
 
 * fils électriques (gros moteurs/batteries, fin circuit commande, fin avec embout)
