@@ -85,7 +85,7 @@ Le Nano peut être alimenté par le PC via le connecteur USB mini-B, de 7 à 12V
 http://www.robotshop.com/eu/fr/controleur-double-moteur-14a-pololu.html : 64 euros ('tain se font plez les gars ! )
 http://www.robotshop.com/eu/fr/controleur-deux-moteurs-dc-10a-5-30v.html : 15 euros
 
-* regulateur de tension pour alimenter RPI : http://www.robotshop.com/en/125v-35v-3a-adjustable-step-down-voltage-regulator.html : 10 euros
+* regulateur de tension pour alimenter RPI (*2): http://www.robotshop.com/en/125v-35v-3a-adjustable-step-down-voltage-regulator.html : 10 euros
 
 * Arduino mega : http://www.robotshop.com/en/arduino-mega-2560-microcontroller-rev3.html : 36 euros
 
